@@ -19,7 +19,6 @@ Me chamo Thomas Reis, tenho 21 anos e sou natural do Distrito Federal. Atualment
             src="https://custom-icon-badges.demolab.com/github/stars/thomasreisdev?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
-    <a href="https://github.com/thomasreisdev?tab=followers">
 </p>
 
 
